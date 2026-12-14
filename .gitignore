@@ -37,4 +37,3 @@ Thumbs.db
 # Environment files
 .env.*.local
 node_modules
-config.bat
